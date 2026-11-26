@@ -8,7 +8,7 @@
 <link rel="icon" href="icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Crohniq Dock – die Widget-Leiste für deinen Mac">
-<meta property="og:description" content="Termine, Musik, Wetter, Fokus und KI in einer gläsernen Leiste über deinem Dock. Kostenlos, signiert & notarisiert.">
+<meta property="og:description" content="Das Schweizer Taschenmesser für dein Dock. Termine, Musik, Wetter, Fokus und KI in einer gläsernen Leiste. Kostenlos, signiert & notarisiert.">
 <meta property="og:url" content="https://qx2c4kh2v4-spec.github.io/Crohniq_Dock_GifAway/">
 <meta property="og:image" content="https://qx2c4kh2v4-spec.github.io/Crohniq_Dock_GifAway/shot1.jpg">
 <meta property="og:image:width" content="1700">
@@ -73,6 +73,15 @@
   .card ul li{margin-bottom:5px}
   .price{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:8px 16px;border-radius:999px;
     background:rgba(245,197,66,.12);border:1px solid rgba(245,197,66,.35);color:var(--gold);font-weight:700;font-size:15px}
+  .flag{position:relative;flex:0 0 auto;width:20px;height:20px;background:#d52b1e;border-radius:4px}
+  .flag::before,.flag::after{content:"";position:absolute;background:#fff}
+  .flag::before{left:8px;top:4px;width:4px;height:12px}
+  .flag::after{left:4px;top:8px;width:12px;height:4px}
+  .swiss{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
+    padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;margin-bottom:20px}
+  .knife{font-size:clamp(17px,2.4vw,22px);font-weight:700;color:#fff;margin:0 0 14px}
+  .knife b{color:#ff5c4d}
+  .hdr-flag{width:16px;height:16px}
 </style>
 </head>
 <body>
@@ -80,11 +89,14 @@
   <header>
     <img src="icon.png" alt="Crohniq Dock">
     <div class="name">Crohniq Dock</div>
+    <span class="flag hdr-flag" title="Swiss made"></span>
   </header>
 
   <div class="hero">
     <img src="icon.png" alt="Crohniq Dock">
+    <div><span class="swiss"><span class="flag"></span> Premium Software aus der Schweiz</span></div>
     <h1>Dein Mac – auf einen Blick</h1>
+    <p class="knife">Das <b>Schweizer Taschenmesser</b> für dein Dock.</p>
     <p>Termine, Musik, Wetter, Fokus und KI in einer gläsernen Leiste direkt über deinem Dock. Über 50 Widgets, die nur erscheinen, wenn du sie brauchst.</p>
     <div class="row">
       <a class="btn" href="https://github.com/qx2c4kh2v4-spec/Crohniq_Dock_GifAway/releases/latest/download/Crohniq-Dock.dmg">

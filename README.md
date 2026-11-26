@@ -1,5 +1,7 @@
 # Crohniq Dock
 
+🇨🇭 **Premium Software aus der Schweiz – das Schweizer Taschenmesser für dein Dock.**
+
 **Dein Mac – auf einen Blick.** Termine, Musik, Wetter, Fokus und KI in einer gläsernen Leiste über deinem Dock. Über 50 Widgets, die nur erscheinen, wenn du sie brauchst.
 
 ![Crohniq Dock](docs/shot1.jpg)
