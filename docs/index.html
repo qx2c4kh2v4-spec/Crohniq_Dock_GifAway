@@ -79,8 +79,10 @@
   .flag::after{left:4px;top:8px;width:12px;height:4px}
   .swiss{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
     padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;margin-bottom:20px}
-  .knife{font-size:clamp(17px,2.4vw,22px);font-weight:700;color:#fff;margin:0 0 14px}
+  .knife{font-size:clamp(17px,2.4vw,22px);font-weight:700;color:#fff;margin:0}
   .knife b{color:#ff5c4d}
+  .knifeRow{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 14px;flex-wrap:wrap}
+  .knife-svg{width:140px;height:auto;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45))}
   .hdr-flag{width:16px;height:16px}
 </style>
 </head>
@@ -96,7 +98,37 @@
     <img src="icon.png" alt="Crohniq Dock">
     <div><span class="swiss"><span class="flag"></span> Premium Software aus der Schweiz</span></div>
     <h1>Dein Mac – auf einen Blick</h1>
-    <p class="knife">Das <b>Schweizer Taschenmesser</b> für dein Dock.</p>
+    <div class="knifeRow">
+      <svg class="knife-svg" viewBox="0 0 210 96" role="img" aria-label="Schweizer Taschenmesser">
+        <defs>
+          <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ff4b3e"/><stop offset="1" stop-color="#c81a0f"/>
+          </linearGradient>
+          <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f2f5fa"/><stop offset="1" stop-color="#b9c1cf"/>
+          </linearGradient>
+          <linearGradient id="steel2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#dfe4ec"/><stop offset="1" stop-color="#aab3c2"/>
+          </linearGradient>
+        </defs>
+        <!-- screwdriver (fanned down-right) -->
+        <path d="M120 54 L198 74 Q204 76 201 81 L122 66 Z" fill="url(#steel2)" stroke="#949db0" stroke-width="1"/>
+        <rect x="193" y="72" width="12" height="7" rx="1.5" transform="rotate(14 199 75)" fill="#8b94a6"/>
+        <!-- main blade (fanned up-right) -->
+        <path d="M118 44 L196 24 Q204 24 202 31 L120 56 Z" fill="url(#steel)" stroke="#949db0" stroke-width="1"/>
+        <!-- handle -->
+        <rect x="14" y="28" width="104" height="40" rx="20" fill="url(#red)" stroke="#9e1b12" stroke-width="1.5"/>
+        <!-- swiss cross -->
+        <g fill="#fff">
+          <rect x="60" y="38" width="9" height="20" rx="2"/>
+          <rect x="54.5" y="43.5" width="20" height="9" rx="2"/>
+        </g>
+        <!-- pivot rivets -->
+        <circle cx="112" cy="40" r="4.5" fill="#5b6472"/>
+        <circle cx="112" cy="56" r="4.5" fill="#5b6472"/>
+      </svg>
+      <p class="knife">Das <b>Schweizer Taschenmesser</b> für dein Dock.</p>
+    </div>
     <p>Termine, Musik, Wetter, Fokus und KI in einer gläsernen Leiste direkt über deinem Dock. Über 50 Widgets, die nur erscheinen, wenn du sie brauchst.</p>
     <div class="row">
       <a class="btn" href="https://github.com/qx2c4kh2v4-spec/Crohniq_Dock_GifAway/releases/latest/download/Crohniq-Dock.dmg">
