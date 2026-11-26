@@ -2,6 +2,8 @@
 
 **Dein Mac – auf einen Blick.** Termine, Musik, Wetter, Fokus und KI in einer gläsernen Leiste über deinem Dock. Über 50 Widgets, die nur erscheinen, wenn du sie brauchst.
 
+![Crohniq Dock](docs/shot1.jpg)
+
 ### ⬇ Download
 
 **[Crohniq-Dock.dmg herunterladen](https://github.com/qx2c4kh2v4-spec/Crohniq_Dock_GifAway/releases/latest/download/Crohniq-Dock.dmg)** · macOS 26+ · Apple-signiert & notarisiert
