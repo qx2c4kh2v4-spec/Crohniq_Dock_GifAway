@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crohniq Dock – die Widget-Leiste für deinen Mac</title>
+<meta name="description" content="Crohniq Dock bringt Termine, Musik, Wetter, Fokus und KI in eine gläserne Leiste über deinem Dock. Kostenlos laden, Premium mit einem Code freischalten.">
+<link rel="icon" href="icon.png">
+<style>
+  :root{
+    --bg:#0b1020; --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.12);
+    --fg:#eef2ff; --muted:#aab4d4; --blue:#3b82f6; --blue2:#60a5fa; --gold:#f5c542;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--fg);background:
+      radial-gradient(1200px 600px at 70% -10%, #1b2b5a 0%, transparent 60%),
+      radial-gradient(900px 500px at 10% 10%, #182046 0%, transparent 55%),
+      var(--bg);}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{padding:28px 0;display:flex;align-items:center;gap:12px}
+  header img{width:40px;height:40px;border-radius:10px}
+  header .name{font-weight:800;letter-spacing:.2px}
+  .hero{padding:48px 0 24px;text-align:center}
+  .hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 20px 60px rgba(0,0,0,.5);margin-bottom:22px}
+  .hero h1{font-size:clamp(30px,5vw,48px);margin:0 0 12px;line-height:1.08;
+    background:linear-gradient(90deg,#fff,var(--blue2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{font-size:clamp(16px,2.2vw,20px);color:var(--muted);max-width:620px;margin:0 auto 28px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--blue2),var(--blue));
+    color:#fff;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:14px;font-size:17px;
+    box-shadow:0 10px 30px rgba(59,130,246,.45);transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.secondary{background:var(--card);border:1px solid var(--line);box-shadow:none;font-weight:600}
+  .sub{margin-top:12px;color:var(--muted);font-size:14px}
+  .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+  section{padding:40px 0}
+  h2{font-size:26px;margin:0 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+  .steps{counter-reset:s;display:grid;gap:14px;max-width:720px}
+  .step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .step::before{counter-increment:s;content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;
+    background:var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .step b{display:block;margin-bottom:2px}
+  .step span{color:var(--muted);font-size:14px}
+  .code{display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:700;
+    background:#0e1530;border:1px solid var(--line);border-radius:10px;padding:8px 14px;color:#fff;letter-spacing:1px}
+  .gold{color:var(--gold)}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#0e1530;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;display:block;overflow:auto;color:#cfe0ff}
+  footer{padding:40px 0;color:var(--muted);font-size:13px;text-align:center;border-top:1px solid var(--line);margin-top:20px}
+  .note{color:var(--muted);font-size:13px;text-align:center;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="Crohniq Dock">
+    <div class="name">Crohniq Dock</div>
+  </header>
+
+  <div class="hero">
+    <img src="icon.png" alt="Crohniq Dock">
+    <h1>Dein Mac – auf einen Blick</h1>
+    <p>Termine, Musik, Wetter, Fokus und KI in einer gläsernen Leiste direkt über deinem Dock. Über 50 Widgets, die nur erscheinen, wenn du sie brauchst.</p>
+    <div class="row">
+      <a class="btn" href="https://github.com/qx2c4kh2v4-spec/Crohniq_Dock_GifAway/releases/latest/download/Crohniq-Dock.dmg">
+        ⬇ Kostenlos laden (.dmg)
+      </a>
+      <a class="btn secondary" href="https://github.com/qx2c4kh2v4-spec/Crohniq_Dock_GifAway/releases/latest">Alle Versionen</a>
+    </div>
+    <div class="sub">macOS 26 oder neuer · Apple-signiert und notarisiert · kein Konto nötig</div>
+  </div>
+
+  <section>
+    <h2>Was drin ist</h2>
+    <div class="grid">
+      <div class="card"><h3>Dein Tag</h3><p>Kalender, Erinnerungen, Mail und Wetter mit Vorhersage – immer griffbereit.</p></div>
+      <div class="card"><h3>Fokus</h3><p>Pomodoro, Timer, Fokuszeit, Trinken und Fortschritt.</p></div>
+      <div class="card"><h3>Dein Mac, schneller</h3><p>App-Starter, Arbeitsbereiche, Finder, Copy &amp; Paste, Bildschirmfotos, Lautstärke.</p></div>
+      <div class="card"><h3>KI an der Leiste</h3><p>Frag Apple Intelligence, Claude oder ChatGPT direkt aus dem Dock.</p></div>
+      <div class="card"><h3>Ganz dein Stil</h3><p>Größe, Abstand, Glas-Färbung und eigene Hintergründe.</p></div>
+      <div class="card"><h3>Privat</h3><p>Liest nur auf deinem Mac und sendet nichts weiter.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>So installierst du</h2>
+    <div class="steps">
+      <div class="step"><div><b>Laden &amp; öffnen</b><span>Die <b>Crohniq-Dock.dmg</b> öffnen und <b>Crohniq Dock</b> in den Ordner „Programme“ ziehen.</span></div></div>
+      <div class="step"><div><b>Starten</b><span>App aus „Programme“ öffnen. Beim ersten Start führt dich ein Assistent durch die nötigen Freigaben (Kalender, Standort &amp; Co.).</span></div></div>
+      <div class="step"><div><b>Loslegen</b><span>Die Leiste erscheint über deinem Dock. Rechtsklick → „Widget hinzufügen“, um sie einzurichten.</span></div></div>
+    </div>
+    <p class="note">Oder per Terminal mit Homebrew: <span class="code">brew install --cask crohniq-dock</span> <span style="opacity:.6">(bald verfügbar)</span></p>
+  </section>
+
+  <section>
+    <h2>Premium &amp; Giveaway</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Premium kostenlos freischalten</h3>
+        <p>Kalender, KI, Erinnerungen, Fokus, Fotos und mehr sind Zusatzfunktionen. Schalte sie in der App mit dem Code frei:</p>
+        <p style="margin-top:12px"><span class="code">CROHNIQ_DOCK_PREM</span></p>
+        <p style="margin-top:10px">In der App: Menüleisten-Symbol → „Alle Funktionen freischalten …“ → Code eingeben.</p>
+      </div>
+      <div class="card">
+        <h3><span class="gold">★</span> Das Giveaway</h3>
+        <p>Als Bonus zeigt die Leiste deine letzten WhatsApp- und Signal-Chats sowie den Safari- und Firefox-Verlauf direkt in den aufklappenden Listen – alles nur lokal auf deinem Mac.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Crohniq Dock · für macOS · Direktvertrieb über GitHub · nicht mit Apple verbunden
+  </footer>
+</div>
+</body>
+</html>
